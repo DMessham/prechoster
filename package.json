@@ -58,7 +58,7 @@
     "remark-rehype": "^10.1.0",
     "rollup": "^2.77.0",
     "sass": "^1.63.6",
-    "svelte": "^3.55.1",
+    "svelte": "^5.55.7",
     "svgo": "^2.8.0",
     "unified": "^10.1.2",
     "whatwg-url": "^11.0.0"
