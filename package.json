@@ -29,7 +29,7 @@
     "rollup-plugin-postcss": "^4.0.2",
     "rollup-plugin-terser": "^7.0.2",
     "typescript": "^4.7.4",
-    "vite": "^4.5.1"
+    "vite": "^8.0.16"
   },
   "dependencies": {
     "@bramus/specificity": "^2.1.0",
@@ -42,7 +42,7 @@
     "@ltd/j-toml": "^1.38.0",
     "@uiw/codemirror-theme-xcode": "^4.11.4",
     "@uiw/react-codemirror": "^4.11.4",
-    "@vitejs/plugin-react": "^4.0.3",
+    "@vitejs/plugin-react": "^4.7.0",
     "base64-js": "^1.5.1",
     "css-tree": "^2.1.0",
     "events": "^3.3.0",
